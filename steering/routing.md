@@ -12,5 +12,5 @@ The reviewer is the agent that runs Pancake's `check` on a finished order, when 
 | Kind of work | Words that suggest it | Station | Reviewer |
 | --- | --- | --- | --- |
 | Coding | fix, bug, build, refactor, test, implement, feature, code, commit, pr, release | claude | codex |
-| Research on X | x, twitter, tweets, trending, research, what people are saying | grok.com | |
+| Research on X | x, twitter, tweets, trending, research, people saying, sentiment | grok.com | |
 | Anything else | | claude | |
