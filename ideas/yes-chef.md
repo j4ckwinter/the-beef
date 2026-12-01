@@ -63,6 +63,17 @@ Every agent starts inside the-beef, and the order names the project. The agent f
 
 The look follows Grok Bot, the Mac and iPhone app SpaceXAI and Cursor launched in August 2026 ([9to5Mac, 21 August 2026](https://9to5mac.com/2026/08/21/grok-bot-is-an-all-new-iphone-and-mac-app-from-spacexai-and-cursor/)): its level of polish and its layout ideas, not a copy of its look.
 
+## Styling
+
+shadcn/ui on Tailwind 4 and Radix, the same stack as Panky's web app and agentcanuse (both on `shadcn` 4.23, `radix-ui` 1.8.1 and Tailwind 4.3.5 on 2026-12-01).
+
+- One dark token file of CSS variables for colour, radius, spacing and type, written before the first component. A lint rule fails on arbitrary Tailwind values such as `bg-[#111]`.
+- The xterm.js theme for the agent tabs is generated from the same tokens, so terminals and the app chrome stay in step.
+- Command, Tabs, Resizable, Sheet, Tooltip and Sonner cover the prompt bar, the order tabs and the panes.
+- Grok Build's desktop app sets the polish level: dense dark surfaces, quiet borders, one accent. Borrow those ideas, not its look.
+- Before building, mock two or three dark palettes as screenshots for Jack to pick from.
+- If Jack's planned replacement for Pancake UI exists by then, yes-chef can move onto it. It does not wait for it.
+
 ## Unknowns to settle first
 
 - Google sign-in often refuses embedded browsers, so the chat tabs may need email login.
