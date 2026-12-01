@@ -22,7 +22,7 @@ Checked on 1 December 2026.
 - Installed agents: `claude` (Claude Code 2.1.333) and `codex` (0.166.0). Cursor's or Grok Build's command line is not installed, so the Grok station shows as unavailable, and its `grok` command and flags are untested. Ollama 0.40.13 is installed but was not running, so model-suggested routing has only been tested against a stand-in.
 - One real order ran through the app on 1 December 2026: a read-only Claude Code question about elvis, recorded in the demo. Claude asked to trust `../elvis` for that session first, and the demo script answered yes.
 - The chat tabs load chatgpt.com in its own persistent session. Signing in has not been tried.
-- Two alternative dark palettes, `ember` and `service`, sit beside the default for Jack to choose from. The one he doesn't pick should be deleted.
+- Two alternative dark palettes, `ember` and `service`, sit beside the default for Jack to choose from. The ones he doesn't pick should be deleted.
 
 ## Showcase
 
