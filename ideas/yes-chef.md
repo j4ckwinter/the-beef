@@ -1,9 +1,9 @@
 ---
 status: found
 found: 2026-12-01
-title: short-order
-pitch: A Mac Electron control room for the-beef. Every prompt becomes an order that short-order routes to the right agent (Claude Code, Codex, Grok Build or a local model) and the right Pancake Stack workflow, then logs. Agents can hand orders to each other, review each other's work, and race on the same fix, and the-beef is the one memory they all share.
-demo: Type "fix the hook in elvis" with no tag and watch short-order route it to Claude with the pancake fix workflow, open a tab, and start in the-beef; when Claude finishes, Codex reviews the change in a second tab; mid-task Claude asks Grok through short-order's MCP tool what X is saying about a release, and the answer comes back; the order log shows all three runs; the idea queue board shows short-order's own idea moving to "picked".
+title: yes-chef
+pitch: A Mac Electron control room for the-beef. Every prompt becomes an order that yes-chef routes to the right agent (Claude Code, Codex, Grok Build or a local model) and the right Pancake Stack workflow, then logs. Agents can hand orders to each other, review each other's work, and race on the same fix, and the-beef is the one memory they all share.
+demo: Type "fix the hook in elvis" with no tag and watch short-order route it to Claude with the pancake fix workflow, open a tab, and start in the-beef; when Claude finishes, Codex reviews the change in a second tab; mid-task Claude asks Grok through yes-chef's MCP tool what X is saying about a release, and the answer comes back; the order log shows all three runs; the idea queue board shows yes-chef's own idea moving to "picked".
 sources:
   - https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side  # posted 2026-11-29
   - https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/  # posted 2026-12-01
@@ -13,9 +13,9 @@ sources:
 
 ## What it is
 
-Jack's subscriptions are Claude, ChatGPT (Codex), Grok (Grok Build, which is Cursor renamed) and a local model, and each lives in its own app. The-beef already decides where work goes (project map, wiki, steering, idea queue), and Pancake Stack already decides how it is done. short-order is the program that reads both, starts the right agent, and keeps a record. The Electron window is one view of it.
+Jack's subscriptions are Claude, ChatGPT (Codex), Grok (Grok Build, which is Cursor renamed) and a local model, and each lives in its own app. The-beef already decides where work goes (project map, wiki, steering, idea queue), and Pancake Stack already decides how it is done. yes-chef is the program that reads both, starts the right agent, and keeps a record. The Electron window is one view of it.
 
-Like a short-order cook, it takes every order at one counter and sends it to the right station.
+The name comes from The Bear, the show the-beef is named after: Jack calls the order, and every agent answers "yes, chef" from its station.
 
 ## The order
 
@@ -38,8 +38,8 @@ Every agent starts inside the-beef, and the order names the project. The agent f
 | Where projects live, machine facts | the-beef project map and wiki, read as they are |
 | Routing rules | a new steering file in the-beef, agreed with Jack on 2026-12-01 |
 | Which workflow and how carefully | Pancake Stack, never reimplemented |
-| How to start each vendor's program | short-order's adapters |
-| The order log and the router | short-order's own repository |
+| How to start each vendor's program | yes-chef's adapters |
+| The order log and the router | yes-chef's own repository |
 | Whether routing is good | routing fixtures in Pancake Stack Evals |
 
 ## Phases
@@ -54,7 +54,7 @@ Every agent starts inside the-beef, and the order names the project. The agent f
 
 ## Rules it has to keep
 
-- Every agent runs as its vendor's own program, signed in to Jack's own account. Anthropic bars subscription logins in third-party tools and in the Agent SDK ([The Register, 6 April 2026](https://www.theregister.com/2026/04/06/anthropic_closes_door_on_subscription/)), so short-order never reads a login token or calls a vendor's API itself.
+- Every agent runs as its vendor's own program, signed in to Jack's own account. Anthropic bars subscription logins in third-party tools and in the Agent SDK ([The Register, 6 April 2026](https://www.theregister.com/2026/04/06/anthropic_closes_door_on_subscription/)), so yes-chef never reads a login token or calls a vendor's API itself.
 - The vendors' chat memory stays in their own tabs. The-beef is the shared memory.
 - Unattended orders (bake-offs, the queue build) each run in their own worktree with the narrowest permissions that work.
 - Cross-vendor review and bake-offs spend two or three times the usage, so they are opt-in per order until the log shows they are worth it.
