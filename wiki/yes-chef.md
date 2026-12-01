@@ -17,15 +17,17 @@ Checked on 1 December 2026 against yes-chef's `main`.
 
 Checked on 1 December 2026.
 
-- It is on `main` with no remote. Creating a GitHub repository needs Jack's request.
-- Not packaged: run it with `npm run dev` from the checkout. It has not been installed into `/Applications`, and no `beef` link is on the `PATH`.
+- It is on `main`, pushed to the private repository [j4ckwinter/yes-chef](https://github.com/j4ckwinter/yes-chef), created at Jack's request on 1 December 2026.
+- Not packaged: run it with `npm run dev` from the checkout. It has not been installed into `/Applications`.
+- `~/.local/bin/beef` links to `bin/beef.mjs` in the checkout, so `beef` on the `PATH` runs whatever the checkout holds.
+- The MCP `dispatch` tool is not registered with Claude Code: adding it from a session was blocked by the permission check, as with mezzala. Jack can add it with `claude mcp add --scope user yes-chef -- node ~/dev/yes-chef/bin/beef.mjs --mcp`. A handshake against `beef --mcp` listed the `dispatch` tool.
 - Installed agents: `claude` (Claude Code 2.1.333) and `codex` (0.166.0). Cursor's or Grok Build's command line is not installed, so the Grok station shows as unavailable, and its `grok` command and flags are untested. Ollama 0.40.13 is installed but was not running, so model-suggested routing has only been tested against a stand-in.
 - One real order ran through the app on 1 December 2026: a read-only Claude Code question about elvis, recorded in the demo. Claude asked to trust `../elvis` for that session first, and the demo script answered yes.
 - The chat tabs load chatgpt.com in its own persistent session. Signing in has not been tried.
-- Two alternative dark palettes, `ember` and `service`, sit beside the default for Jack to choose from. The ones he doesn't pick should be deleted.
+- Jack chose the warm `ember` palette on 1 December 2026; the neutral and blue alternatives were removed.
 
 ## Showcase
 
 - Idea sources: [DASH](https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side) (posted 29 November 2026), [Cursor renamed Grok Build](https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/) (posted 1 December 2026), [handing one conversation between agents](https://dev.to/apoorvdarshan/how-i-hand-one-conversation-between-claude-code-codex-and-four-other-coding-agents-8mn) (about 2 November 2026), [AgentsRoom](https://agentsroom.dev/features/multi-provider) (seen 1 December 2026).
-- Demo: `../yes-chef/docs/demo.gif`, about 25 seconds, at the top of the README. `scripts/demo.ts` regenerates it, and runs one real Claude Code order to do so.
-- Status: not ready. The project has no GitHub repository yet.
+- Demo: `../yes-chef/docs/demo.gif`, about 20 seconds, at the top of the README. `scripts/demo.ts` regenerates it and runs one real, read-only Claude Code order to do so. It makes its window ignore the desktop's keyboard and mouse, after Jack's typing reached an earlier recording.
+- Status: not ready. The GitHub repository is private.
