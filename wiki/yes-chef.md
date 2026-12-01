@@ -29,5 +29,5 @@ Checked on 1 December 2026.
 ## Showcase
 
 - Idea sources: [DASH](https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side) (posted 29 November 2026), [Cursor renamed Grok Build](https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/) (posted 1 December 2026), [handing one conversation between agents](https://dev.to/apoorvdarshan/how-i-hand-one-conversation-between-claude-code-codex-and-four-other-coding-agents-8mn) (about 2 November 2026), [AgentsRoom](https://agentsroom.dev/features/multi-provider) (seen 1 December 2026).
-- Demo: `../yes-chef/docs/demo.gif`, about 20 seconds, at the top of the README. `scripts/demo.ts` regenerates it and runs one real, read-only Claude Code order to do so. It makes its window ignore the desktop's keyboard and mouse, after Jack's typing reached an earlier recording.
+- Demo: `../yes-chef/docs/demo.gif`, about 20 seconds, at the top of the README. `scripts/demo.ts` regenerates it and runs one real, read-only Claude Code order to do so. It makes its window ignore the desktop's keyboard and mouse, after outside keystrokes, most likely Jack's, reached an earlier recording.
 - Status: not ready. The GitHub repository is private.
