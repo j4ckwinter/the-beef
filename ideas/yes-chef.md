@@ -3,7 +3,7 @@ status: found
 found: 2026-12-01
 title: yes-chef
 pitch: A Mac Electron control room for the-beef. Every prompt becomes an order that yes-chef routes to the right agent (Claude Code, Codex, Grok Build or a local model) and the right Pancake Stack workflow, then logs. Agents can hand orders to each other, review each other's work, and race on the same fix, and the-beef is the one memory they all share.
-demo: Type "fix the hook in elvis" with no tag and watch short-order route it to Claude with the pancake fix workflow, open a tab, and start in the-beef; when Claude finishes, Codex reviews the change in a second tab; mid-task Claude asks Grok through yes-chef's MCP tool what X is saying about a release, and the answer comes back; the order log shows all three runs; the idea queue board shows yes-chef's own idea moving to "picked".
+demo: Type "fix the hook in elvis" with no tag and watch yes-chef route it to Claude with the pancake fix workflow, open a tab, and start in the-beef; when Claude finishes, Codex reviews the change in a second tab; mid-task Claude asks Grok through yes-chef's MCP tool what X is saying about a release, and the answer comes back; the order log shows all three runs; the idea queue board shows yes-chef's own idea moving to "picked".
 sources:
   - https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side  # posted 2026-11-29
   - https://www.technology.org/2026/12/01/cursor-renamed-grok-build-spacexsi-agents-window-build-december-7/  # posted 2026-12-01
