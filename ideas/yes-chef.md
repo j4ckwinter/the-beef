@@ -1,5 +1,5 @@
 ---
-status: found
+status: building
 found: 2026-12-01
 title: yes-chef
 pitch: A Mac Electron control room for the-beef. Every prompt becomes an order that yes-chef routes to the right agent (Claude Code, Codex, Grok Build or a local model) and the right Pancake Stack workflow, then logs. Agents can hand orders to each other, review each other's work, and race on the same fix, and the-beef is the one memory they all share.
