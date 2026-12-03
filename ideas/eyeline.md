@@ -1,5 +1,5 @@
 ---
-status: picked
+status: found
 found: 2026-11-23
 title: eyeline
 pitch: A browser overlay and CLI that finds icons sitting inside buttons, chips and avatars on a live page, measures where their visual weight really sits, and flags the ones that look off-centre even though the CSS says they are centred, with the exact nudge to fix each one.
